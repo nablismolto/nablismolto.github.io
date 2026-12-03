@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A school exhibition project concept exploring attendance monitoring, automated time keeping, and library noise monitoring.">
+  <meta name="theme-color" content="#090b16">
+  <title>Smart School Management System | Nablis Molto</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .project-page { padding-top: 70px; }
+    .project-back { display: inline-flex; align-items: center; gap: 9px; color: var(--cyan); font-size: .9rem; margin-bottom: 34px; }
+    .project-page h1 { max-width: 850px; font-size: clamp(2.5rem, 5vw, 4.4rem); }
+    .project-lead { max-width: 760px; color: var(--muted); font-size: 1.08rem; line-height: 1.9; margin-top: 22px; }
+    .project-meta { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 26px; }
+    .project-meta span { border: 1px solid var(--line); background: rgba(255,255,255,.025); color: #c5cceb; border-radius: 999px; padding: 7px 12px; font-size: .75rem; }
+    .detail-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 42px; }
+    .detail-panel { padding: 26px; border: 1px solid var(--line); border-radius: var(--radius); background: linear-gradient(145deg, rgba(23,29,52,.86), rgba(13,17,32,.82)); }
+    .detail-panel h2 { font-size: 1.35rem; margin-bottom: 14px; }
+    .detail-panel p, .detail-panel li { color: var(--muted); font-size: .92rem; line-height: 1.85; }
+    .detail-panel ul { padding-left: 20px; }
+    .detail-panel li + li { margin-top: 8px; }
+    .module-list { display: grid; gap: 16px; margin-top: 22px; }
+    .module { padding: 22px 24px; border: 1px solid var(--line); border-radius: 17px; background: rgba(18,23,42,.58); }
+    .module h3 { font-size: 1.1rem; margin-bottom: 8px; }
+    .module p { color: var(--muted); font-size: .9rem; line-height: 1.8; }
+    .module .tag-row { margin-top: 13px; }
+    .honesty-note { margin-top: 28px; padding: 22px 24px; border-left: 2px solid var(--purple); background: rgba(177,124,255,.07); border-radius: 0 14px 14px 0; }
+    .honesty-note strong { display: block; margin-bottom: 6px; }
+    .honesty-note p { color: var(--muted); font-size: .9rem; line-height: 1.8; }
+    .project-footer { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 38px; }
+    @media (max-width: 700px) { .project-page { padding-top: 48px; } .detail-grid { grid-template-columns: 1fr; } .detail-panel { padding: 22px; } }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="index.html#home" aria-label="Nablis Molto home"><span class="brand-mark">N</span><span>Nablis<span class="brand-dot">.</span></span></a>
+      <a class="nav-contact" href="index.html#projects">Back to projects <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main class="container project-page">
+    <a class="project-back" href="index.html#projects"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i> Back to portfolio</a>
+    <p class="eyebrow">SCHOOL EXHIBITION · TEAM CONCEPT</p>
+    <h1>Smart School Management <span class="gradient-text">System.</span></h1>
+    <p class="project-lead">A school exhibition project exploring how simple electronic and software-based tools could support everyday school routines: recording attendance, keeping class time, and monitoring noise in the library.</p>
+    <div class="project-meta">
+      <span>Team leader</span><span>Approximately two months</span><span>Research and concept development</span>
+    </div>
+
+    <section class="section" aria-labelledby="overview-title">
+      <div class="section-heading">
+        <p class="eyebrow">01 / OVERVIEW</p>
+        <h2 id="overview-title">The problem we <span class="gradient-text">explored.</span></h2>
+      </div>
+      <div class="detail-grid">
+        <article class="detail-panel">
+          <h2>Our idea</h2>
+          <p>We explored whether a connected set of small systems could make a few school routines easier to manage. Rather than treating it as one finished product, we approached it as a concept with three possible parts: attendance monitoring, automated time announcements, and library noise monitoring.</p>
+        </article>
+        <article class="detail-panel">
+          <h2>My role</h2>
+          <p>I led the group and introduced the attendance-monitoring and time-teller ideas. I helped organize discussions, research possible components and connections, study code with AI assistance, and prepare a PowerPoint presentation to explain the proposed system.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="modules-title">
+      <div class="section-heading">
+        <p class="eyebrow">02 / PROPOSED MODULES</p>
+        <h2>How the system was <span class="gradient-text">planned.</span></h2>
+        <p class="section-intro">These were proposed components and workflows researched for the exhibition—not three completed, deployed systems.</p>
+      </div>
+      <div class="module-list">
+        <article class="module">
+          <h3>01. Attendance monitoring</h3>
+          <p>The concept explored using a camera and face-recognition software to identify students and record attendance. The proposed research setup involved a Raspberry Pi, camera, display, buzzer, OpenCV, and an SQLite database.</p>
+          <div class="tag-row"><span>Raspberry Pi research</span><span>Camera</span><span>OpenCV</span><span>SQLite</span></div>
+        </article>
+        <article class="module">
+          <h3>02. Automated time teller</h3>
+          <p>The idea was to use a real-time clock (RTC) to keep track of the school schedule and trigger a bell or signal when classes, breaks, and lunch periods changed.</p>
+          <div class="tag-row"><span>RTC concept</span><span>Schedule logic</span><span>Automatic bell</span></div>
+        </article>
+        <article class="module">
+          <h3>03. Library noise monitoring</h3>
+          <p>We also explored a simple noise-monitoring concept using a sound sensor and indicator lights to signal when the library became too noisy. The proposed components included an Arduino, sound sensor, and LEDs.</p>
+          <div class="tag-row"><span>Arduino research</span><span>Sound sensor</span><span>LED indicators</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="work-title">
+      <div class="section-heading">
+        <p class="eyebrow">03 / WHAT I DID</p>
+        <h2>My work and <span class="gradient-text">learning.</span></h2>
+      </div>
+      <div class="detail-grid">
+        <article class="detail-panel">
+          <h2>Research and collaboration</h2>
+          <ul>
+            <li>Led the group during approximately two months of project work.</li>
+            <li>Proposed the attendance-monitoring and automated time-teller ideas.</li>
+            <li>Researched hardware components and how the proposed parts could connect.</li>
+            <li>Helped coordinate discussions and prepare the exhibition presentation.</li>
+          </ul>
+        </article>
+        <article class="detail-panel">
+          <h2>Working with code</h2>
+          <p>I used AI assistance to help explore example code, then studied the code, worked to understand how it functioned, and made modifications during computer-based testing. This was part of my learning and research; it was not a complete software deployment.</p>
+        </article>
+      </div>
+      <div class="honesty-note">
+        <strong>What was—and wasn't—completed</strong>
+        <p>We developed the concept, researched components and connections, explored code on a computer, and presented the proposal. Resource limitations meant we did not build and test the complete hardware system. I describe this as a research and design concept, not a finished working product.</p>
+      </div>
+    </section>
+
+    <div class="project-footer">
+      <a class="button button-primary" href="index.html#projects">Back to portfolio <span aria-hidden="true">↗</span></a>
+      <a class="button button-secondary" href="index.html#contact">Get in touch</a>
+    </div>
+  </main>
+
+  <footer class="footer container"><a class="brand" href="index.html#home"><span class="brand-mark">N</span><span>Nablis<span class="brand-dot">.</span></span></a><p>Made with curiosity and HTML/CSS.</p><a href="index.html#home" class="back-top">Back to portfolio ↑</a></footer>
+</body>
+</html>
