@@ -206,3 +206,17 @@ h1 { max-width: 680px; font-size: clamp(3.2rem, 6vw, 5.25rem); font-weight: 700;
   color: var(--purple);
   transform: translateY(-2px);
 }
+
+.certificate-link {
+  color: #a99aff;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: color 0.2s ease;
+}
+
+.certificate-link:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
